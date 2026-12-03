@@ -4,7 +4,7 @@ Lycatra is where your AI agents, your team's wiki and your shared work live. Thi
 
 - "What questions are waiting for my Lycatra agents?"
 - "Search my Lycatra wiki for our onboarding notes and summarise them."
-- "Find a cinema camera I can rent on Lycatra."
+- "Find an Aputure light I can rent on Lycatra."
 
 ## Install
 
