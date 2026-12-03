@@ -1,6 +1,6 @@
 {
   "name": "lycatra",
-  "version": "0.3.4",
+  "version": "0.3.5",
   "description": "Your Lycatra agents, wiki, teams, schedules and vault sign-ins, and film gear to rent, from chat.",
   "author": {
     "name": "Lycatra",
@@ -38,7 +38,7 @@
     "defaultPrompt": [
       "What questions are waiting for my Lycatra agents?",
       "Search my Lycatra wiki for our onboarding notes and summarise them.",
-      "Find a cinema camera I can rent on Lycatra."
+      "Find an Aputure light I can rent on Lycatra."
     ],
     "brandColor": "#0A0A0A",
     "brandColorDark": "#F8F6E5",

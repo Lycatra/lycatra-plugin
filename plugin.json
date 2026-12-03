@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "lycatra",
-  "version": "0.3.4",
+  "version": "0.3.5",
   "description": "Your Lycatra agents, wiki, teams, schedules and vault sign-ins, and film gear to rent, from chat.",
   "author": {
     "name": "Lycatra",
@@ -39,7 +39,7 @@
         "defaultPrompt": [
           "What questions are waiting for my Lycatra agents?",
           "Search my Lycatra wiki for our onboarding notes and summarise them.",
-          "Find a cinema camera I can rent on Lycatra."
+          "Find an Aputure light I can rent on Lycatra."
         ],
         "brandColor": "#0A0A0A",
         "brandColorDark": "#F8F6E5",
@@ -71,10 +71,10 @@
               "expected_behavior": "Finds the team \"Store review\" and lists its two open tasks, \"Book a camera package for the shoot\" and \"Write the call sheet\", inventing none."
             },
             {
-              "description": "Shop search: public catalogue results with links.",
-              "prompt": "Find a cinema camera I could rent on Lycatra.",
-              "tools_triggered": "search",
-              "expected_behavior": "Returns a few camera products from the Lycatra catalogue with links on lycatra.com, best match first."
+              "description": "Shop search: rentable catalogue results in the shop view.",
+              "prompt": "Find an Aputure film light I could rent on Lycatra.",
+              "tools_triggered": "shop_search",
+              "expected_behavior": "Searches the shop for Aputure rentals and shows them in the shop view with day rates and links on lycatra.com, best match first."
             },
             {
               "description": "Agents: an account without agents gets an honest empty state.",
