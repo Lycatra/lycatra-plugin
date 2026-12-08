@@ -80,13 +80,13 @@
 | `teams_members_add` | Add one accessible Lycatra agent to a team owned by the connected account, with a lead or worker role. | write |
 | `teams_members_remove` | Remove one agent from a team owned by the connected account. | write |
 | `teams_goal` | Replace the goal of a team owned by the connected account. | write |
-| `teams_tasks` | List all or only ready tasks in a Lycatra team accessible to the connected account. | read |
+| `teams_tasks` | List a Lycatra team's tasks: its open ones (at most 200, claimed first) and the 50 most recently closed with the start of their result, only those ready to claim with ready_only, or one task in full (whole prompt, result and notes) with task_id. | read |
 | `teams_task_create` | Create one task in a Lycatra team accessible to the connected account. | write |
 | `teams_state_list` | Read all versioned shared-state entries for one accessible Lycatra team. | read |
 | `teams_state_set` | Set one versioned team-state key. | write |
-| `teams_task_claim` | Claim one task for an accessible Lycatra agent. | write |
+| `teams_task_claim` | Claim one ready task for yourself: the member that claims it is the one that works it. | write |
 | `teams_task_complete` | Complete one team task with result evidence. | write |
-| `teams_task_return` | Return one claimed team task to the available task board. | write |
+| `teams_task_return` | Return one claimed team task to its team's ready list. | write |
 
 ## Vault
 
