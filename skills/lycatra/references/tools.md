@@ -18,6 +18,8 @@
 | Tool | Summary | Safety |
 |---|---|---|
 | `issues_report` | File a bug or feedback with evidence: what happened, what you expected, and how to reproduce it. | write |
+| `issues_design` | Read an issue's sanitized live-design context: saved views, anchored threads, proposals, safe captures, and Also-in-flight-here overlapping variations and open issues touching the same route. | read |
+| `issues_propose` | Attach a working variation/commit proposal to an internal anchored design thread without changing live rollout policy. | write |
 
 ## Wiki
 
