@@ -174,7 +174,7 @@ The full command list is in `skills/lycatra-cli/SKILL.md`.
 |---|---|---|---|
 | Account | Show Lycatra account | - | - |
 | Agents | List accessible Lycatra agents | - | - |
-| Feedback | - | - | Report a bug or feedback |
+| Feedback | Read sanitized live-design context for an issue | - | Report a bug or feedback; Attach an exploratory design proposal to an internal issue thread |
 | Wiki | List Lycatra wiki spaces; List Lycatra wiki documents; Search Lycatra wiki; Read Lycatra wiki document; List wiki page versions; List wiki page files; List wiki child pages; List wiki backlinks; List wiki discussions; Show wiki discussion; Read wiki canvases | - | Create Lycatra wiki document; Update Lycatra wiki document; Delete Lycatra wiki document; Remove a file from a wiki page; Start wiki discussion; Reply to wiki discussion; Draw on a wiki canvas; Undo a wiki canvas write |
 | Schedules | List scheduled agent tasks | - | Schedule an agent task; Cancel a scheduled agent task |
 | Notifications | List agent notifications; List open notification questions | - | Dismiss agent notification; Snooze agent notifications; Answer notification question; Ask a notification question |
