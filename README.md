@@ -187,6 +187,7 @@ The full command list is in `skills/lycatra-cli/SKILL.md`.
 | Shop | Search the shop; Read a product; Compare products; List categories; Read a category's filters; Prepare a cart; One shop's offers; Check a product request | - | Ask for a product |
 | Orders | List my orders; Track an order | - | - |
 | Checkout | - | Review an order | - |
+| Previews | - | - | Manage previews |
 <!-- generated:tools:end -->
 
 Showing a vault item returns its username, notes and visible fields. No tool

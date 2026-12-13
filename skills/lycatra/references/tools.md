@@ -158,3 +158,9 @@
 | Tool | Summary | Safety |
 |---|---|---|
 | `checkout_preview` | Prepare an order of the person's for them to review and place on Lycatra: from product and offer ids (shop_product), a rental's days and cover. | draft |
+
+## Previews
+
+| Tool | Summary | Safety |
+|---|---|---|
+| `previews` | List or toggle self-serve feature previews and All Canary for the connected account or bound agent. | write |
