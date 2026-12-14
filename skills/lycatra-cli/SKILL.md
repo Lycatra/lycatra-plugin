@@ -37,6 +37,27 @@ for local coding harnesses is a separate, optional task, not a prerequisite.
 Installing, signing in and updating (`lycatra update`) need the user's
 authorization. Never run them, or repair commands, as part of diagnosis.
 
+## Pages and equipment
+
+Shop browsing works signed out. For private work, check the active identity
+and use the exact space from `lycatra wiki spaces`. Wiki knowledge defaults
+to production even on the dev channel. For work on the dev wiki, use `--dev`.
+
+| Task | Start here |
+|---|---|
+| Follow the links from a page | `lycatra wiki filing <slug> --space <space>` |
+| See film fields and links | `lycatra wiki presets shotlist` |
+| Read a shot and its linked rows | `lycatra wiki items <slug> --kind shot --link-depth 1` |
+| Locate and inspect a file | `lycatra wiki file search --space <space> --tags camera` then `lycatra wiki file show <key>` |
+| Compare rental totals | `lycatra shop compare <id> <id> --start YYYY-MM-DD --end YYYY-MM-DD` |
+| Cite a manual or video | `lycatra shop product <id> --source-query DMX` |
+| Check a product draft | `lycatra wiki product show <id>` then `lycatra wiki product validate <id> --file page.md` |
+| Find an open discussion | `lycatra wiki discuss list <slug> --open --order top` |
+
+Use `--help` on a command for the supported flags. Where listed, `--input -`
+takes the corresponding MCP arguments from stdin. Keep the ids and versions
+from the read. After a conflict, reread the latest work before changing it.
+
 ## Commands
 
 <!-- generated:machine-commands:start -->

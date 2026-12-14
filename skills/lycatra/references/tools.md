@@ -28,24 +28,75 @@ For replies, surveys, files and room controls connect to `/api/mcp?tools=chat` w
 | Tool | Summary | Safety |
 |---|---|---|
 | `wiki_spaces` | List the wiki spaces this connection can access. | read |
-| `wiki_list` | List wiki documents accessible to the connected Lycatra account, newest first. | read |
+| `wiki_list` | List readable wiki pages, newest first. | read |
 | `wiki_search` | Search titles and content across wiki documents accessible to the connected Lycatra account, the names of files attached to them, and the words drawn on their canvases (read a canvas hit with wiki_canvas_show, its page_slug and key). | read |
 | `wiki_read` | Read one accessible Lycatra wiki document by slug. | read |
+| `wiki_items` | Read the live rows, page ids and revisions of an item view. | read |
+| `wiki_edit_items` | Save up to 100 ordered edits atomically. | write |
 | `wiki_create` | Create one document in a wiki space accessible to the connected Lycatra account. | write |
-| `wiki_edit` | Update the title or Markdown body of one accessible wiki document, supplying expected_version from wiki_read whenever content is supplied. | write |
+| `wiki_edit` | Update the title, manual tags or Markdown body. | write |
 | `wiki_delete` | Permanently delete one accessible Lycatra wiki document. | write |
 | `wiki_history` | List recent versions of one accessible wiki page. | read |
 | `wiki_files` | List the files attached to one accessible wiki page, oldest first. | read |
 | `wiki_detach` | Remove one file from a wiki page: it leaves the page's attachments and its text, and the page's history keeps it. | write |
 | `wiki_children` | List direct child pages below one accessible wiki page. | read |
 | `wiki_backlinks` | List accessible wiki pages that link to one page. | read |
-| `wiki_discuss_list` | List discussion threads on one accessible wiki page. | read |
-| `wiki_discuss_show` | Read one accessible wiki discussion and its replies. | read |
+| `wiki_discuss_list` | List discussions on a readable wiki page or product:<numeric id>. | read |
+| `wiki_discuss_show` | Read a wiki or published product thread, including its replies, coordinates and chosen answer. | read |
 | `wiki_discuss_new` | Start a titled discussion on one accessible wiki page. | write |
 | `wiki_discuss_reply` | Post a reply to one accessible wiki discussion. | write |
 | `wiki_canvas_show` | Read the Excalidraw canvases on one wiki page as outlines (each shape with its id, label and position, each arrow with its ends) and who is on each now with what they have selected. | read |
 | `wiki_canvas_edit` | Draw on a canvas of one wiki page, live: people with it open see the change at once and can undo it as a whole. | write |
 | `wiki_canvas_undo` | Undo one agent write on a wiki canvas as a whole: batch_id names it (any agent's, from wiki_canvas_edit or the canvas notice), or without it your own latest write (asking again answers already_undone; an older write needs its batch_id). | write |
+| `wiki_version` | Pass a version_id from wiki_history to read its Markdown and tags. | read |
+| `wiki_links` | Supply the slug of a saved page or the Markdown you intend to write. | read |
+| `wiki_changes` | Latest change per visible page, newest first. | read |
+| `wiki_move` | For older nested pages only. | write |
+| `wiki_presets` | Get the actual insertable items directive, linked page names and field schemas for wiki_create and wiki_edit_items. | read |
+| `wiki_item_history` | See recent revisions of an item in an authorized page view. | read |
+| `wiki_me` | Read timed rows assigned to the signed-in account and verified email, linked day revisions and editable space ids. | read |
+| `wiki_call_roster` | Coordinators can inspect recipient status and request one person's exact preview by email before sharing. | read |
+| `wiki_call_sheets` | List recent call sheets addressed to the signed-in account's verified email. | read |
+| `wiki_call_sheet` | Read only the recipient’s own day, calls and changes. | read |
+| `wiki_call_coordinators` | The page author can replace the full list after reviewing coordinators in wiki_items. | write |
+| `wiki_call_share` | After explicit approval of the recipient, version and channel in wiki_call_roster, share or resend one personal sheet. | write |
+| `wiki_call_revoke` | Revoke the current grant after the coordinator approves this recipient and delivery from wiki_call_roster. | write |
+| `wiki_call_acknowledge` | Record that the signed-in recipient has seen a particular version, or confirm every call on it. | write |
+| `wiki_call_confirm` | Confirm a single reviewed call as the signed-in participant. | write |
+| `wiki_page_schema` | Discover Markdown blocks, attributes, nesting rules and source examples for wiki articles or shop product pages. | read |
+| `wiki_product_read` | Get published Markdown and the same private draft you see in the editor, with live facts and version numbers. | read |
+| `wiki_product_validate` | Check complete Markdown against the product's published page, with line diagnostics and a text preview. | read |
+| `wiki_product_write` | Replace your own working text after reading it. | write |
+| `wiki_product_propose` | After reviewing the exact saved draft with the author, submit that version to catalogue reviewers. | write |
+| `wiki_discuss_resolve` | Choose an answer as starter, or record an editorial outcome. | write |
+| `wiki_discuss_reopen` | Reopen a settled discussion for more replies. | write |
+| `wiki_discuss_watch` | Follow every reply (all), hear only what addresses you (participating), or mute the wiki thread (ignore). | write |
+| `wiki_discuss_move` | Move to a line, product row or page with the same audience. | write |
+| `wiki_discuss_vote` | Upvote a discussion or withdraw your vote. | write |
+| `wiki_discuss_edit` | Replace your message. | write |
+| `wiki_discuss_remove` | Delete a reply or your entire thread including its replies. | write |
+| `wiki_discuss_moderate` | Remove a wiki message with its audit reason or hide a public contribution as a catalog moderator. | write |
+| `wiki_discuss_report` | Send the reason privately to Lycatra with the id of the public discussion or reply. | write |
+| `wiki_discuss_publish` | Start a public product discussion or reply as the connected person. | write |
+| `wiki_discuss_reviews` | Read the rating distribution, average and verified contributions with their optional text. | read |
+| `wiki_discuss_review` | Set one to five stars for a product the person received. | write |
+| `wiki_discuss_unreview` | Remove the person's rating and review text for this product. | write |
+| `wiki_file_find` | Find files across one space or page. | read |
+| `wiki_file_get` | Get a file's home, tags, recording facts, original measurements, slate corrections and current version. | read |
+| `wiki_file_edit` | Apply or remove your own shared or private tag, put away or bring back in your view, move within a page, update the slate, name a version or restore one as a new version. | write |
+| `wiki_file_download` | Read a bounded chunk. | read |
+| `wiki_attach` | Attach text or base64 bytes (up to 256 KiB) to a page, or upload a new version with replace_key and expected_version. | write |
+| `wiki_tags` | Count pages and visible files by tag. | read |
+| `wiki_counts` | Count pages by space and available filter values using wiki_list filters. | read |
+| `wiki_query` | Read a live wiki-query listing. | read |
+| `wiki_filing` | List area hubs and overviews in one space. | read |
+| `wiki_file_page` | File a page on an overview by slug with on, remove it with off, set its area by key, or use clear_area to unfile. | write |
+| `wiki_overview` | Enable an overview with an optional tag, or disable it to end the overview without removing member tags. | write |
+| `wiki_page_role` | Space administrators can register or rename a hub using its area key and display name, mark a space-page, or release either to regular. | write |
+| `wiki_define_tag` | Set the meaning and complete alias list of a canonical tag for pages and files in one space. | write |
+| `wiki_views` | Read this caller's saved filters. | read |
+| `wiki_save_view` | Save a name and at least one wiki_list filter for this caller. | write |
+| `wiki_remove_view` | Forget one of this caller's stored filters by ID. | write |
 
 ## Schedules
 
@@ -182,11 +233,11 @@ For replies, surveys, files and room controls connect to `/api/mcp?tools=chat` w
 | Tool | Summary | Safety |
 |---|---|---|
 | `shop_search` | Search Lycatra's film, photo and drone equipment to buy or rent in Switzerland, by text, category, brand, exact specifications and price. | read |
-| `shop_product` | Read one product: specifications (compatibility called out), identifiers, images, and every seller's offer with gross price, stock, condition, shipping, lead time, or rental day rate, booking and pickup. | read |
+| `shop_product` | Read a product page with images, specifications, compatibility, seller offers and pickup cities. | read |
 | `shop_compare` | Compare two to five distinct numeric product ids from shop_search or shop_product; repeated ids count once. | read |
 | `shop_categories` | List the shop's categories with the slugs shop_search and shop_filters take. | read |
 | `shop_filters` | Read a category's specifications with the exact values its products carry and how many carry each (pass value as filters[key] to shop_search), numeric ranges, and its buy and rent price range. | read |
-| `shop_cart` | Prepare a cart from product and offer ids (and rental dates) and get the link the person opens to land in checkout with it, plus a priced preview. | read |
+| `shop_cart` | Recheck product and offer ids, quantities and rental dates. | read |
 | `shop_store` | Read one shop on Lycatra by its handle (the <slug> in lycatra.com/r/<slug>): its name, its page and a page of its offers with price, stock or booking, in the order its store shows them. | read |
 | `shop_request_product` | Ask for a product the shop does not list yet, so we source it. | write |
 | `shop_request_status` | Check whether a product asked for with shop_request_product is in yet; once it is, returns its id for shop_product. | read |
