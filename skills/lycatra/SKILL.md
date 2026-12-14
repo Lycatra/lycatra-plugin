@@ -55,6 +55,31 @@ For knowledge work, search, read the chosen document, then edit only that one.
 For agent work, list agents first. Before creating a recurring schedule, show
 the time and timezone you understood.
 
+## Working across pages, files and the shop
+
+Follow `nextCursor` when listing tools. The second page includes files, film,
+filing and product drafts. A delegated connection only sees supported actions.
+
+- Carry the `space_id` and `slug` from search into reads and edits. Use
+  `wiki_filing` to follow an overview, `wiki_links` to check a draft, and
+  `wiki_history` then `wiki_version` to compare text. If an edit conflicts,
+  reread before merging. Preserve embeds and manual tags.
+- For a film, use `wiki_presets` to get the actual fields and link types.
+  Create initial rows together with `preset_items`. Use `wiki_items` with
+  `link_depth` to follow a shot to its schedule and takes. Keep row ids and
+  revisions for edits. Preview the individual recipient's call sheet and
+  confirm the recipient and version before sharing.
+- Find files with `wiki_file_find`. Follow the cursor until done, even on an
+  empty batch. Pin the version from `wiki_file_get` across download chunks.
+  Keep private tags private.
+- Use product numbers from `shop_search`. Compare the same dates and quantity,
+  check the seller's total, and pass the returned offer id to `shop_cart`.
+  A checkout link opens a review. It makes no reservation. For a source
+  question, use `shop_product` with `sourceQuery` and cite its page or timestamp.
+- For a correction, use `wiki_product_read` and `wiki_product_validate` before
+  saving the working copy. Preserve the author's existing factual edits.
+  Check the intended audience before proposing a draft or posting publicly.
+
 ## Chat
 
 With the Chat connection, start with `matrix_profile` and `matrix_rooms`, then
