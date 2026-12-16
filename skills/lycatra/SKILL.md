@@ -35,10 +35,21 @@ store tokens.
 ## First run
 
 When the user has just connected Lycatra or asks what it can do, call `whoami`
-to confirm the account, then offer three things to try: what questions are
-waiting for their agents, a search of their wiki, and film gear to rent. Agent
-and browser tools need at least one agent; if `agent_list` is empty, point them
-to https://lycatra.com/ai to create one.
+to confirm the acting identity, scopes, and push-event capability, then offer
+three things to try: what notifications or questions are waiting for their
+agents, a search of their wiki, and film gear to rent. Agent and browser tools
+need at least one agent; if `agent_list` is empty, point them to
+https://lycatra.com/ai to create one.
+
+## Notifications
+
+Every agent shares one unified notification board across Matrix, `/ai`,
+questions, schedules, mail, and webhooks. Use `notify_list` to read waiting
+items, `notify_show` to open the full message body and provenance,
+`notify_reply` to answer where the message came from, `notify_dismiss` once
+handled, `notify_mode` to set `loud`, `vibrate`, `mute`, or `reset` per source,
+`notify_snooze` for quiet windows, and `notify_questions` / `notify_answer` /
+`notify_ask` for structured questions.
 
 ## How to work
 
