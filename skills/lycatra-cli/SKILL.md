@@ -99,12 +99,18 @@ before running anything inside an agent that changes its state.
 `lycatra vault run` puts secrets in the child process's environment, never in
 your transcript. Do not print them from inside the command.
 
-## Cloud notifications
+## Cloud VMs and notifications
 
-A cloud chat receives Lycatra events only through a verified MCP Events
-subscription on `https://dev.lycatra.com/api/mcp/cloud`. `lycatra notify targets
-connect` stays `awaiting_host` until the receiving host creates it, and
-`lycatra notify targets doctor --json` checks capability without changing
-anything. `lycatra notify wake` drives only a local app-server or monitor, never
-a hosted chat. Before you set up, diagnose or resync event delivery, read
-[references/notify-events.md](references/notify-events.md).
+In a cloud VM with `LYCATRA_AUTH_JSON_B64` (or `LYCATRA_DEV_AUTH_JSON_B64`),
+run `lycatra setup --cloud` to restore credentials without interactive prompts.
+Check `lycatra whoami` to see your active identity and the wake command for your
+environment (`lycatra notify wake stream` for persistent monitors,
+`lycatra notify wake once` for one-shot background wakeups, or
+`lycatra notify wake rpc` for local Codex app-servers; hosted pods wake
+automatically and never run `lycatra notify wake`).
+
+A no-shell cloud chat receives Lycatra events only through a verified MCP Events
+subscription on `https://dev.lycatra.com/api/mcp`. `lycatra notify targets connect` stays
+`awaiting_host` until the receiving host creates it, and `lycatra notify targets doctor --json`
+checks capability without changing anything. Before you set up, diagnose or resync
+event delivery, read [references/notify-events.md](references/notify-events.md).

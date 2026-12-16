@@ -7,7 +7,7 @@ For replies, surveys, files and room controls connect to `/api/mcp?tools=chat` w
 
 | Tool | Summary | Safety |
 |---|---|---|
-| `whoami` | Show the name and email of the Lycatra account connected to this conversation. | read |
+| `whoami` | Show the Lycatra account, acting principal (user or bound agent), transport, and granted capabilities for this connection. | read |
 
 ## Agents
 
@@ -116,6 +116,9 @@ For replies, surveys, files and room controls connect to `/api/mcp?tools=chat` w
 | `notify_questions` | List open questions waiting for an accessible Lycatra agent to answer. | read |
 | `notify_answer` | Answer the current question in one open stack for an accessible Lycatra agent. | write |
 | `notify_ask` | Ask a human or agent one question through Lycatra notifications. | write |
+| `notify_show` | Open one notification on an accessible Lycatra agent's board to read its full message body and provenance. | write |
+| `notify_reply` | Reply to an answerable notification on an accessible Lycatra agent's board (/ai thread, open question, or Matrix conversation). | write |
+| `notify_mode` | Set how one source (app word, room, person, webhook channel, or topic) reaches an accessible Lycatra agent: loud, vibrate, mute, or reset to default. | write |
 
 ## Matrix chat
 
