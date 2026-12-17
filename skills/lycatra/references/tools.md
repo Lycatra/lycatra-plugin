@@ -192,7 +192,7 @@ For replies, surveys, files and room controls connect to `/api/mcp?tools=chat` w
 | Tool | Summary | Safety |
 |---|---|---|
 | `vault_status` | Report whether the connected account's vault is currently unlocked, which collections it can reach, and which access requests are still open. | read |
-| `vault_unlock` | Return an account-bound Lycatra HTTPS link to unlock and remember vault access in the browser. | write |
+| `vault_unlock` | Return an account-bound Lycatra HTTPS link where the user unlocks vault access in their browser, which then remembers it. | write |
 | `vault_list` | List vault items the connected account may reach: names, hosts, collections, and ids. | read |
 | `vault_show` | Show one vault item's metadata, its username, its notes, and the values of its non-hidden custom fields. | read |
 | `vault_request` | File a request for access to a vault collection the account cannot reach yet, with the reason it is needed. | write |
@@ -210,7 +210,7 @@ For replies, surveys, files and room controls connect to `/api/mcp?tools=chat` w
 | `browser_screenshot` | Capture the agent browser's current page as a PNG image. | read |
 | `browser_login` | Fill a vault item's username, password, and two-factor code into the sign-in form already open in the agent's browser, then submit it. | write |
 | `browser_signup` | Generate a password, save it to the vault as a new login, and fill the sign-up form open in the agent's browser with it. | write |
-| `browser_close` | Close the agent browser session, discarding its pages and in-memory state. | write |
+| `browser_close` | Close the agent browser session, discarding its pages and in-memory state, so a signed-in session is not left open in the pod once a browser flow is finished. | write |
 
 ## Search
 
@@ -250,7 +250,7 @@ For replies, surveys, files and room controls connect to `/api/mcp?tools=chat` w
 | Tool | Summary | Safety |
 |---|---|---|
 | `orders_list` | List the person's own equipment orders on Lycatra, newest first: number, date, where it stands and the total. | read |
-| `orders_get` | Read one of the person's orders by number (LY-…) or id, or the order placed from a review by its reviewId: each line's status and seller, whether it is paid, shipped (and with which carrier) or delivered, a rental's pickup and return, the withdrawal right, and the totals. | read |
+| `orders_get` | Read one of the person's orders by number (LY-…) or id, or the order placed from a review by its reviewId: each line's status and seller, whether it is paid, shipped (and with which carrier) or delivered, a rental's pickup and return, the withdrawal right, and the order's totals as charged. | read |
 
 ## Checkout
 
