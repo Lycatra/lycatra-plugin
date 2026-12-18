@@ -86,7 +86,7 @@ These also run only from the CLI:
 | Record a bug or user feedback with attachments (the `issues_report` tool does the same without files) | `lycatra issues report "<evidence>" [--kind feedback] [--attach <file>]` |
 | Hand work to another agent and get its reply | `lycatra agent handoff <agent> "<brief>" [--wait]` |
 | Create an agent (or in the app at /ai) | `lycatra agent create <name> --purpose "..."` |
-| Ask to run a command on an enrolled computer | `lycatra ssh request <computer> --exec "<command>" --for 2h --why "<reason>" --wait` |
+| Run a command on an enrolled computer (without access, its owner is asked) | `lycatra ssh <computer> --why "<reason>" --wait -- <command>` |
 <!-- generated:cli-only-commands:end -->
 
 Add `--json` when you need to read the output. A bare `lycatra ssh <agent>`
