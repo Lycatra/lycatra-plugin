@@ -52,7 +52,13 @@ For replies, surveys, files and room controls connect to `/api/mcp?tools=chat` w
 | `wiki_links` | Supply the slug of a saved page or the Markdown you intend to write. | read |
 | `wiki_changes` | Latest change per visible page, newest first. | read |
 | `wiki_move` | For older nested pages only. | write |
-| `wiki_presets` | Get the actual insertable items directive, linked page names and field schemas for wiki_create and wiki_edit_items. | read |
+| `wiki_presets` | Get the actual insertable items directive, linked page names and the space's collection fields for wiki_create and wiki_edit_items. | read |
+| `wiki_types_list` | List the collections rows can belong to in a space, with their fields in order. | read |
+| `wiki_types_show` | Read one collection's label and fields, as wiki_edit_items validates them. | read |
+| `wiki_types_create` | Space editors create a collection, e.g. | write |
+| `wiki_types_field_add` | Space editors add a field at the end. | write |
+| `wiki_types_field_edit` | Space editors relabel a field, set its options or make it private. | write |
+| `wiki_types_field_remove` | Space editors stop showing a field. | write |
 | `wiki_item_history` | See recent revisions of an item in an authorized page view. | read |
 | `wiki_me` | Read timed rows assigned to the signed-in account and verified email, linked day revisions and editable space ids. | read |
 | `wiki_call_roster` | Coordinators can inspect recipient status and request one person's exact preview by email before sharing. | read |
