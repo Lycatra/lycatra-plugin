@@ -189,6 +189,7 @@ The full command list is in `skills/lycatra-cli/SKILL.md`.
 | Orders | List my orders; Track an order | - | - |
 | Checkout | - | Review an order | - |
 | Previews | - | - | Manage previews |
+| Websites | List websites; Read a website; List the sections a page can hold | - | Edit a website's draft; Publish a website's draft |
 <!-- generated:tools:end -->
 
 Showing a vault item returns its username, notes and visible fields. No tool
