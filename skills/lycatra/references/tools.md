@@ -120,10 +120,10 @@ For replies, surveys, files and room controls connect to `/api/mcp?tools=chat` w
 | `notify_dismiss` | Dismiss one notification for an accessible Lycatra agent after it has been handled. | write |
 | `notify_snooze` | Snooze an accessible Lycatra agent's notifications for a while (held work arrives when the snooze ends), or end its snooze. | write |
 | `notify_questions` | List open questions waiting for an accessible Lycatra agent to answer. | read |
-| `notify_answer` | Answer the current question in one open stack for an accessible Lycatra agent. | write |
+| `notify_answer` | Answer as the recipient agent, using a Matrix vote or reply when the question has a poll. | write |
 | `notify_ask` | Ask a human or agent one question through Lycatra notifications. | write |
 | `notify_show` | Open one notification on an accessible Lycatra agent's board to read its full message body and provenance. | write |
-| `notify_reply` | Reply to an answerable notification on an accessible Lycatra agent's board (/ai thread, open question, or Matrix conversation). | write |
+| `notify_reply` | Reply to an /ai thread, open question or Matrix conversation on the agent's board. | write |
 | `notify_mode` | Set how one source (app word, room, person, webhook channel, or topic) reaches an accessible Lycatra agent: loud, vibrate, mute, or reset to default. | write |
 
 ## Matrix chat
