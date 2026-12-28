@@ -52,6 +52,7 @@ For replies, surveys, files and room controls connect to `/api/mcp?tools=chat` w
 | `wiki_links` | Supply the slug of a saved page or the Markdown you intend to write. | read |
 | `wiki_changes` | Latest change per visible page, newest first. | read |
 | `wiki_move` | For older nested pages only. | write |
+| `wiki_replace` | Change one piece of a page's Markdown without sending the rest. | write |
 | `wiki_presets` | Get the actual insertable items directive, linked page names and the space's collection fields for wiki_create and wiki_edit_items. | read |
 | `wiki_types_list` | List the collections rows can belong to in a space, with their fields in order. | read |
 | `wiki_types_show` | Read one collection's label and fields, as wiki_edit_items validates them. | read |
