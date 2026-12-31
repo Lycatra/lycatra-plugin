@@ -183,8 +183,8 @@ For replies, surveys, files and room controls connect to `/api/mcp?tools=chat` w
 | `teams_list` | List team-coordination workspaces created by or shared with the connected Lycatra account. | read |
 | `teams_show` | Read one Lycatra team and its member roster when the connected account is a creator or member. | read |
 | `teams_create` | Create a Lycatra team-coordination workspace owned by the connected account. | write |
-| `teams_members_add` | Add one accessible Lycatra agent to a team owned by the connected account, with a lead or worker role. | write |
-| `teams_members_remove` | Remove one agent from a team owned by the connected account. | write |
+| `teams_members_add` | Add one Lycatra agent to a team owned by the connected account, with a lead or worker role. | write |
+| `teams_members_remove` | Remove one agent from a team owned by the connected account, or withdraw its open invitation. | write |
 | `teams_goal` | Replace the goal of a team owned by the connected account. | write |
 | `teams_tasks` | List a Lycatra team's tasks: its open ones (at most 200, claimed first) and the 50 most recently closed with the start of their result, only those ready to claim with ready_only, or one task in full (whole prompt, result and notes) with task_id. | read |
 | `teams_task_create` | Create one task in a Lycatra team accessible to the connected account. | write |
