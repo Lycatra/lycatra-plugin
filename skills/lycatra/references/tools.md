@@ -35,7 +35,7 @@ For replies, surveys, files and room controls connect to `/api/mcp?tools=chat` w
 | `wiki_edit_items` | Save up to 100 ordered edits atomically. | write |
 | `wiki_create` | Create one document in a wiki space accessible to the connected Lycatra account. | write |
 | `wiki_edit` | Update the title, manual tags or Markdown body. | write |
-| `wiki_delete` | Permanently delete one accessible Lycatra wiki document. | write |
+| `wiki_delete` | Delete one accessible Lycatra wiki document. | write |
 | `wiki_history` | List recent versions of one accessible wiki page. | read |
 | `wiki_files` | List the files attached to one accessible wiki page, oldest first. | read |
 | `wiki_detach` | Remove one file from a wiki page: it leaves the page's attachments and its text, and the page's history keeps it. | write |
