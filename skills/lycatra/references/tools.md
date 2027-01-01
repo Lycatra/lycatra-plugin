@@ -193,6 +193,7 @@ For replies, surveys, files and room controls connect to `/api/mcp?tools=chat` w
 | `teams_task_claim` | Claim one ready task for yourself: the member that claims it is the one that works it. | write |
 | `teams_task_complete` | Complete one team task with result evidence. | write |
 | `teams_task_return` | Return one claimed team task to its team's ready list. | write |
+| `teams_rm` | Dissolve a team you created, close its open tasks and remove its shared notes. | write |
 
 ## Vault
 
