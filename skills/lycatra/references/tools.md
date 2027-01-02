@@ -278,6 +278,7 @@ For replies, surveys, files and room controls connect to `/api/mcp?tools=chat` w
 |---|---|---|
 | `sites_list` | List the websites of the organizations you belong to, newest change first: each one's address in Lycatra, name, language, live address and published version. | read |
 | `sites_get` | Read one website: its parts and their fields (model), its design tokens, and the draft's content with its version and what keeps it from publishing. | read |
+| `sites_preview` | Get the address that shows the website itself with everything in the draft, as the next publish makes it. | write |
 | `sites_sections` | List the section types this website's pages offer, each with one line on when to use it and when not to, its fields, and the starter a new one holds. | read |
 | `sites_edit` | Change a website's draft with 1 to 50 small edits, made in order, all or none: set a field, insert, move or remove a section or record. | write |
 | `sites_publish` | Publish the draft as the website's next version. | write |
