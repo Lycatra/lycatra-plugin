@@ -79,7 +79,7 @@ For replies, surveys, files and room controls connect to `/api/mcp?tools=chat` w
 | `wiki_discuss_reopen` | Reopen a settled discussion for more replies. | write |
 | `wiki_discuss_watch` | Follow every reply (all), hear only what addresses you (participating), or mute the wiki thread (ignore). | write |
 | `wiki_discuss_move` | Move to a line, product row or page with the same audience. | write |
-| `wiki_discuss_vote` | Upvote a discussion or withdraw your vote. | write |
+| `wiki_discuss_vote` | Upvote a discussion or a reply, or withdraw your vote. | write |
 | `wiki_discuss_edit` | Replace your message. | write |
 | `wiki_discuss_remove` | Delete a reply or your entire thread including its replies. | write |
 | `wiki_discuss_moderate` | Remove a wiki message with its audit reason or hide a public contribution as a catalog moderator. | write |
