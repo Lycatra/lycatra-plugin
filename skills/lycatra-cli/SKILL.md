@@ -71,6 +71,7 @@ from the read. After a conflict, reread the latest work before changing it.
 | Work in a native desktop tab that a person can take over | `lycatra browser native start --browser chromium` requires a desktop with a browser and matching WebDriver |
 | Run a site-authorized partner operation | `lycatra browser partner --task <id> --origin <origin>` use the task id and origin issued with the agent's grant |
 | Reach a shared port locally | `lycatra forward <token> [localPort]` |
+| Use git and gh on the person's connected GitHub account | `lycatra github run -- <command>` no GitHub sign-in is needed here, and the token stays in Lycatra |
 | Run a program with vault secrets in its environment | `lycatra vault run <item> --env NAME=field -- <command>` |
 | Fill a login into the open local browser page | `lycatra vault login <item>` |
 | Check which account is signed in | `lycatra whoami` |
